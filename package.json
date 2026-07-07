@@ -1,0 +1,25 @@
+{
+  "name": "@ai-native-solutions/kat-tribute-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "◊ private tribute · sovereign poster + kat-cube seed for the muse · for Thomas · brass-on-void · MIT · do not share publicly · SPINE + F(S⃗) + κ bands + 6 ops",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "dist/", "README.md", "LICENSE"],
+  "keywords": ["sovereign", "estate", "isa", "konomi", "framework"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/kat-tribute-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/kat-tribute-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
